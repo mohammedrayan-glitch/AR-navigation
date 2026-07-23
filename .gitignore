@@ -1,0 +1,7 @@
+build/ 
+.gradle/ 
+.idea/ 
+.cxx/ 
+app/build/
+SLAM/VOC/ORBvoc.txt 
+SLAM/VOC/ORBvoc.txt 
